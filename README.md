@@ -1,4 +1,4 @@
-# DSA Python
+# DSA C
 
 My journey learning Data Structures and Algorithms using Python.
 
